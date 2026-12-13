@@ -43,6 +43,13 @@ def obtener_backend(modo, nombre):
     if modo == "ruido_demo":
         return FakeTorino()
 
+    return servicio_ibm().backend(nombre)
+
+
+def servicio_ibm():
+    """Conecta con la cuenta local sin enviar circuitos."""
+    if QiskitRuntimeService is None:
+        raise RuntimeError("Instala qiskit-ibm-runtime en el entorno del notebook.")
     load_dotenv(RAIZ / ".env")
 
     token = os.getenv("IBM_QUANTUM_TOKEN")
@@ -63,15 +70,12 @@ def obtener_backend(modo, nombre):
                 "y la instancia correspondiente en el archivo .env local."
             ) from error
 
-    if nombre:
-        return servicio.backend(nombre)
+    return servicio
 
-    disponibles = ", ".join(
-        sorted(backend.name for backend in servicio.backends(operational=True))
-    )
-    raise ValueError(
-        f"Elige un procesador operativo en la celda de configuración: {disponibles or 'ninguno disponible'}."
-    )
+
+def procesadores_disponibles():
+    """Lista procesadores operativos visibles para esta cuenta."""
+    return sorted(b.name for b in servicio_ibm().backends(operational=True))
 
 
 def confirmar_backend(modo, backend):
