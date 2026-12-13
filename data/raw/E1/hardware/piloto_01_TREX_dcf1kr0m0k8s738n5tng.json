@@ -1,0 +1,2417 @@
+{
+  "metadatos": {
+    "modo": "hardware",
+    "condicion": "TREX",
+    "fecha_utc": "2026-12-13T04:08:55.072690+00:00",
+    "job_id": "dcf1kr0m0k8s738n5tng",
+    "backend": "ibm_fez",
+    "disparos": 1024,
+    "semilla": 23,
+    "cuenta": "acct_1",
+    "qiskit": "2.6.3",
+    "nivel_optimizacion": 1,
+    "sesion": "piloto_01"
+  },
+  "circuitos": [
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 7,
+      "valor": 0.6464117775970187,
+      "varianza": 0.0008012756951759944,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 7,
+      "valor": 0.6853261989908191,
+      "varianza": 0.0003853017287412091,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 7,
+      "valor": 0.7545073925797977,
+      "varianza": 0.0007124722641393548,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 0,
+      "profundidad_isa": 7,
+      "valor": -0.7696407786773868,
+      "varianza": 0.0007524922314157352,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 7,
+      "valor": 0.7181653720866802,
+      "varianza": 0.0002902644207117417,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 7,
+      "valor": 0.696342667410013,
+      "varianza": 0.0006019296927810441,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 7,
+      "valor": 0.7459397234933474,
+      "varianza": 0.0003069915229222488,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 0,
+      "profundidad_isa": 7,
+      "valor": -0.674519962733346,
+      "varianza": 0.00045261570687254635,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 7,
+      "valor": 0.7286381458555443,
+      "varianza": 0.00031200523523704503,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 7,
+      "valor": 0.7105727372806134,
+      "varianza": 0.0006275359533581244,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 7,
+      "valor": 0.6985291315639929,
+      "varianza": 0.00032635898697918513,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 0,
+      "profundidad_isa": 7,
+      "valor": -0.6945145963251194,
+      "varianza": 0.00035355556922745047,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 7,
+      "valor": 0.6700592473304123,
+      "varianza": 0.0005091415654913913,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 7,
+      "valor": 0.6843592922429516,
+      "varianza": 0.0002710031181073543,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 7,
+      "valor": 0.7150022456269644,
+      "varianza": 0.0005164448256521284,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 0,
+      "profundidad_isa": 7,
+      "valor": -0.6721021108893465,
+      "varianza": 0.0005422670669347349,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 7,
+      "valor": 0.6644055820335679,
+      "varianza": 0.0008035582773538424,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 7,
+      "valor": 0.6744419201307518,
+      "varianza": 0.0006366014807742129,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 7,
+      "valor": 0.6222529620253959,
+      "varianza": 0.0005630699806214953,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 0,
+      "profundidad_isa": 7,
+      "valor": -0.646340173458637,
+      "varianza": 0.0003696720624116077,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 7,
+      "valor": 0.6442498652973632,
+      "varianza": 0.0008027362779233077,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 7,
+      "valor": 0.7004595850884082,
+      "varianza": 0.001089010496396685,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 7,
+      "valor": 0.7631550417784201,
+      "varianza": 0.0004250295794681269,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 1,
+      "profundidad_isa": 7,
+      "valor": -0.7155929711859973,
+      "varianza": 0.000717146128930757,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 7,
+      "valor": 0.696342667410013,
+      "varianza": 0.000538957072694429,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 7,
+      "valor": 0.7082459608700132,
+      "varianza": 0.0007298428273319809,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 7,
+      "valor": 0.7102298431133467,
+      "varianza": 0.00045556754843910645,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 1,
+      "profundidad_isa": 7,
+      "valor": -0.7181653720866802,
+      "varianza": 0.0006995864512747401,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 7,
+      "valor": 0.7065582020417399,
+      "varianza": 0.0004754365489326399,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 7,
+      "valor": 0.680463722989062,
+      "varianza": 0.0007511796745053311,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 7,
+      "valor": 0.688492793466809,
+      "varianza": 0.00034625278325337917,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 1,
+      "profundidad_isa": 7,
+      "valor": -0.7105727372806134,
+      "varianza": 0.00043413803514823695,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 7,
+      "valor": 0.6680163837714781,
+      "varianza": 0.0004087217382812551,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 7,
+      "valor": 0.7047879278322935,
+      "varianza": 0.0005506136499755773,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 7,
+      "valor": 0.7190879727448327,
+      "varianza": 0.00031717015555201417,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 1,
+      "profundidad_isa": 7,
+      "valor": -0.6741449744482807,
+      "varianza": 0.0010088932250618347,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 7,
+      "valor": 0.6764491877501885,
+      "varianza": 0.0008337767020741372,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 7,
+      "valor": 0.6503547086975106,
+      "varianza": 0.0009226692347930047,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 7,
+      "valor": 0.6925073287056825,
+      "varianza": 0.0007491651128573114,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 1,
+      "profundidad_isa": 7,
+      "valor": -0.6965218639445561,
+      "varianza": 0.0005940438659597975,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 7,
+      "valor": 0.6399260406980519,
+      "varianza": 0.0007104274482931165,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 7,
+      "valor": 0.6637070759942634,
+      "varianza": 0.0005255176724832716,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 7,
+      "valor": 0.7155929711859973,
+      "varianza": 0.0005862779147714988,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 2,
+      "profundidad_isa": 7,
+      "valor": -0.7804503401756647,
+      "varianza": 0.0005044852809219623,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 7,
+      "valor": 0.6646005515166792,
+      "varianza": 0.000672773890378486,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 7,
+      "valor": 0.6646005515166792,
+      "varianza": 0.0005547002277160825,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 7,
+      "valor": 0.6864232561933462,
+      "varianza": 0.00037685177333083745,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 2,
+      "profundidad_isa": 7,
+      "valor": -0.6903910206800129,
+      "varianza": 0.000476230439405027,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 7,
+      "valor": 0.6905000610862458,
+      "varianza": 0.0004915530421167973,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 7,
+      "valor": 0.7386744839527281,
+      "varianza": 0.0007010674535108419,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 7,
+      "valor": 0.6764491877501885,
+      "varianza": 0.0005759128111276205,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 2,
+      "profundidad_isa": 7,
+      "valor": -0.7025436668028664,
+      "varianza": 0.0005630699806214953,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 7,
+      "valor": 0.6864021558018858,
+      "varianza": 0.0007929253888800355,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 7,
+      "valor": 0.6761878380072148,
+      "varianza": 0.0010159356545025454,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 7,
+      "valor": 0.7068307913912276,
+      "varianza": 0.0006750299034281355,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 2,
+      "profundidad_isa": 7,
+      "valor": -0.7272594269805694,
+      "varianza": 0.0004048092774808603,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 7,
+      "valor": 0.680463722989062,
+      "varianza": 0.0005577817562954436,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 7,
+      "valor": 0.6784564553696253,
+      "varianza": 0.0002810313498987427,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 7,
+      "valor": 0.6945145963251194,
+      "varianza": 0.0006114194601739671,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 2,
+      "profundidad_isa": 7,
+      "valor": -0.7005363991834296,
+      "varianza": 0.0004691410437825785,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 7,
+      "valor": 0.7091072342870306,
+      "varianza": 0.0006356456116306832,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 7,
+      "valor": 0.6658689882939189,
+      "varianza": 0.0003505398593551562,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 7,
+      "valor": 0.7134310588863417,
+      "varianza": 0.0008120840075061119,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 3,
+      "profundidad_isa": 7,
+      "valor": -0.7523454802801421,
+      "varianza": 0.0002103239156130937,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 7,
+      "valor": 0.7022943141400132,
+      "varianza": 0.0006838432962530864,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 7,
+      "valor": 0.658648904786679,
+      "varianza": 0.00034241362172096986,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 7,
+      "valor": 0.6884071384366796,
+      "varianza": 0.00021819028912823293,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 3,
+      "profundidad_isa": 7,
+      "valor": -0.6903910206800129,
+      "varianza": 0.0005155883269591616,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 7,
+      "valor": 0.6784564553696253,
+      "varianza": 0.0004986040078848661,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 7,
+      "valor": 0.6985291315639929,
+      "varianza": 0.0004714074256366006,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 7,
+      "valor": 0.7446962868110384,
+      "varianza": 0.0007270049347290951,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 3,
+      "profundidad_isa": 7,
+      "valor": -0.680463722989062,
+      "varianza": 0.0005658400028875221,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 7,
+      "valor": 0.6843592922429516,
+      "varianza": 0.0005380937754143136,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 7,
+      "valor": 0.6884450193608199,
+      "varianza": 0.0003878552806791489,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 7,
+      "valor": 0.6802735651250832,
+      "varianza": 0.0006027797939808428,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 3,
+      "profundidad_isa": 7,
+      "valor": -0.6843592922429516,
+      "varianza": 0.0007384117683945332,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 7,
+      "valor": 0.7186018077583605,
+      "varianza": 0.0004744292681086302,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 7,
+      "valor": 0.7085654696611766,
+      "varianza": 0.0004147478792860477,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 7,
+      "valor": 0.6744419201307518,
+      "varianza": 0.00045932005574848264,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 3,
+      "profundidad_isa": 7,
+      "valor": -0.6443329058392003,
+      "varianza": 0.0007531942361533507,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 7,
+      "valor": 0.6680309005935745,
+      "varianza": 0.0009601870980836654,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 7,
+      "valor": 0.6399260406980519,
+      "varianza": 0.0006356456116306832,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 7,
+      "valor": 0.7242406203846196,
+      "varianza": 0.00037829093155410603,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 4,
+      "profundidad_isa": 7,
+      "valor": -0.7393740064822086,
+      "varianza": 0.000653172604598441,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 7,
+      "valor": 0.6923749029233464,
+      "varianza": 0.0002929702754810884,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 7,
+      "valor": 0.6646005515166792,
+      "varianza": 0.00039726867749954474,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 7,
+      "valor": 0.7042781963833465,
+      "varianza": 0.0007259070385765675,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 4,
+      "profundidad_isa": 7,
+      "valor": -0.7380041945200139,
+      "varianza": 0.00032667046669931606,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 7,
+      "valor": 0.7286381458555443,
+      "varianza": 0.0005456943864073256,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 7,
+      "valor": 0.6603910467946944,
+      "varianza": 0.00031401979688506457,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 7,
+      "valor": 0.6784564553696253,
+      "varianza": 0.0005388952408452593,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 4,
+      "profundidad_isa": 7,
+      "valor": -0.7326526810944178,
+      "varianza": 0.0004610827971904999,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 7,
+      "valor": 0.6966164735965567,
+      "varianza": 0.0006653791667871615,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 7,
+      "valor": 0.6373734303874654,
+      "varianza": 0.0005091415654913913,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 7,
+      "valor": 0.6986593371554909,
+      "varianza": 0.00041628582916201874,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 4,
+      "profundidad_isa": 7,
+      "valor": -0.7190879727448327,
+      "varianza": 0.0005007949824505488,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 7,
+      "valor": 0.6603910467946944,
+      "varianza": 0.0008055728390018619,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 7,
+      "valor": 0.7186018077583605,
+      "varianza": 0.0007564678988313826,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 7,
+      "valor": 0.680463722989062,
+      "varianza": 0.0005577817562954436,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 4,
+      "profundidad_isa": 7,
+      "valor": -0.646340173458637,
+      "varianza": 0.0007725843920155399,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 7,
+      "valor": 0.6982976727887527,
+      "varianza": 0.00088073139662983,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 7,
+      "valor": 0.7047834096877194,
+      "varianza": 0.0007186067116780703,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 7,
+      "valor": 0.7804503401756647,
+      "varianza": 0.00017731474552381649,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 5,
+      "profundidad_isa": 7,
+      "valor": -0.7501835679804866,
+      "varianza": 0.0006143211035199112,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 7,
+      "valor": 0.6884071384366796,
+      "varianza": 0.0005487965445829625,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 7,
+      "valor": 0.7161814898433467,
+      "varianza": 0.0004641770863415733,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 7,
+      "valor": 0.6983265496533464,
+      "varianza": 0.00042506518558465216,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        142,
+        143
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 5,
+      "profundidad_isa": 7,
+      "valor": -0.6983265496533464,
+      "varianza": 0.0005824967358011901,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 7,
+      "valor": 0.6925073287056825,
+      "varianza": 0.0004751847287266375,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 7,
+      "valor": 0.7165945401389237,
+      "varianza": 0.0008841407432746286,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 7,
+      "valor": 0.7085654696611766,
+      "varianza": 0.0003583401531414972,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        143,
+        144
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 5,
+      "profundidad_isa": 7,
+      "valor": -0.6784564553696253,
+      "varianza": 0.0004986040078848661,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 7,
+      "valor": 0.6741449744482807,
+      "varianza": 0.0006917230695098204,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 7,
+      "valor": 0.6925307464786883,
+      "varianza": 0.0011035747764313918,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 7,
+      "valor": 0.7047879278322935,
+      "varianza": 0.0005756533990981048,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        137,
+        147
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 5,
+      "profundidad_isa": 7,
+      "valor": -0.6741449744482807,
+      "varianza": 0.0004663653274070735,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 7,
+      "valor": 0.6824709906084988,
+      "varianza": 0.0005519898915573872,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 7,
+      "valor": 0.6784564553696253,
+      "varianza": 0.0005872447203977313,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 7,
+      "valor": 0.6684201172724414,
+      "varianza": 0.0007270049347290951,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    },
+    {
+      "qubits": [
+        5,
+        6
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 5,
+      "profundidad_isa": 7,
+      "valor": -0.7125800049000501,
+      "varianza": 0.00047719929037465714,
+      "metadatos": {
+        "compilation": {},
+        "circuit_metadata": {}
+      }
+    }
+  ]
+}

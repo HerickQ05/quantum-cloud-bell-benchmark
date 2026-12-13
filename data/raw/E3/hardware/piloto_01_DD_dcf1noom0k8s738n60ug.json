@@ -1,0 +1,6881 @@
+{
+  "metadatos": {
+    "modo": "hardware",
+    "condicion": "DD",
+    "fecha_utc": "2026-12-13T04:13:59.612025+00:00",
+    "job_id": "dcf1noom0k8s738n60ug",
+    "backend": "ibm_fez",
+    "disparos": 1024,
+    "semilla": 23,
+    "cuenta": "acct_1",
+    "qiskit": "2.6.3",
+    "nivel_optimizacion": 1,
+    "sesion": "piloto_01"
+  },
+  "circuitos": [
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 8,
+      "conteos": {
+        "11": 402,
+        "00": 425,
+        "01": 94,
+        "10": 103
+      },
+      "valor": 0.615234375,
+      "varianza": 0.0006069205701351166
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 8,
+      "conteos": {
+        "00": 429,
+        "10": 109,
+        "11": 394,
+        "01": 92
+      },
+      "valor": 0.607421875,
+      "varianza": 0.0006162486970424652
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 8,
+      "conteos": {
+        "00": 427,
+        "10": 76,
+        "11": 425,
+        "01": 96
+      },
+      "valor": 0.6640625,
+      "varianza": 0.0005459189414978027
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 0,
+      "profundidad_isa": 8,
+      "conteos": {
+        "00": 87,
+        "01": 430,
+        "10": 435,
+        "11": 72
+      },
+      "valor": -0.689453125,
+      "varianza": 0.0005123578011989594
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 117,
+        "10": 114,
+        "00": 428,
+        "11": 365
+      },
+      "valor": 0.548828125,
+      "varianza": 0.0006824098527431488
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 407,
+        "01": 109,
+        "11": 379,
+        "10": 129
+      },
+      "valor": 0.53515625,
+      "varianza": 0.0006968826055526733
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 410,
+        "00": 434,
+        "10": 86,
+        "01": 94
+      },
+      "valor": 0.6484375,
+      "varianza": 0.000565946102142334
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 423,
+        "01": 419,
+        "11": 91,
+        "00": 91
+      },
+      "valor": -0.64453125,
+      "varianza": 0.0005708783864974976
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 380,
+        "00": 414,
+        "10": 103,
+        "01": 127
+      },
+      "valor": 0.55078125,
+      "varianza": 0.0006803125143051147
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 407,
+        "10": 116,
+        "11": 382,
+        "01": 119
+      },
+      "valor": 0.541015625,
+      "varianza": 0.0006907247006893158
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 111,
+        "10": 95,
+        "00": 407,
+        "11": 411
+      },
+      "valor": 0.59765625,
+      "varianza": 0.0006277412176132202
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 410,
+        "01": 428,
+        "11": 84,
+        "00": 102
+      },
+      "valor": -0.63671875,
+      "varianza": 0.0005806535482406616
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 386,
+        "00": 427,
+        "10": 100,
+        "01": 111
+      },
+      "valor": 0.587890625,
+      "varianza": 0.0006390474736690521
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 380,
+        "10": 130,
+        "01": 129,
+        "00": 385
+      },
+      "valor": 0.494140625,
+      "varianza": 0.0007381103932857513
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 412,
+        "11": 398,
+        "10": 102,
+        "01": 112
+      },
+      "valor": 0.58203125,
+      "varianza": 0.0006457418203353882
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 416,
+        "10": 426,
+        "11": 73,
+        "00": 109
+      },
+      "valor": -0.64453125,
+      "varianza": 0.0005708783864974976
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 362,
+        "01": 132,
+        "00": 411,
+        "10": 119
+      },
+      "valor": 0.509765625,
+      "varianza": 0.000722791999578476
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 416,
+        "11": 367,
+        "10": 124,
+        "01": 117
+      },
+      "valor": 0.529296875,
+      "varianza": 0.0007029734551906586
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 140,
+        "10": 78,
+        "11": 386,
+        "00": 420
+      },
+      "valor": 0.57421875,
+      "varianza": 0.000654563307762146
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 406,
+        "10": 431,
+        "00": 112,
+        "11": 75
+      },
+      "valor": -0.634765625,
+      "varianza": 0.0005830787122249603
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 342,
+        "01": 159,
+        "00": 412,
+        "10": 111
+      },
+      "valor": 0.47265625,
+      "varianza": 0.0007583945989608765
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 387,
+        "00": 379,
+        "10": 147,
+        "01": 111
+      },
+      "valor": 0.49609375,
+      "varianza": 0.0007362216711044312
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 383,
+        "01": 116,
+        "10": 108,
+        "00": 417
+      },
+      "valor": 0.5625,
+      "varianza": 0.000667572021484375
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 412,
+        "10": 403,
+        "11": 100,
+        "00": 109
+      },
+      "valor": -0.591796875,
+      "varianza": 0.0006345473229885101
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 137,
+        "00": 393,
+        "01": 126,
+        "11": 368
+      },
+      "valor": 0.486328125,
+      "varianza": 0.0007455907762050629
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 124,
+        "11": 344,
+        "00": 404,
+        "10": 152
+      },
+      "valor": 0.4609375,
+      "varianza": 0.0007690787315368652
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 379,
+        "00": 406,
+        "10": 105,
+        "01": 134
+      },
+      "valor": 0.533203125,
+      "varianza": 0.000698920339345932
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 85,
+        "01": 403,
+        "00": 142,
+        "10": 394
+      },
+      "valor": -0.556640625,
+      "varianza": 0.000673975795507431
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 404,
+        "10": 133,
+        "11": 365,
+        "01": 122
+      },
+      "valor": 0.501953125,
+      "varianza": 0.000730510801076889
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 388,
+        "11": 356,
+        "10": 118,
+        "01": 162
+      },
+      "valor": 0.453125,
+      "varianza": 0.0007760524749755859
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 400,
+        "11": 379,
+        "01": 121,
+        "10": 124
+      },
+      "valor": 0.521484375,
+      "varianza": 0.0007109902799129486
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 388,
+        "01": 415,
+        "00": 126,
+        "11": 95
+      },
+      "valor": -0.568359375,
+      "varianza": 0.0006611011922359467
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 409,
+        "01": 150,
+        "11": 354,
+        "10": 111
+      },
+      "valor": 0.490234375,
+      "varianza": 0.000741865485906601
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 353,
+        "00": 408,
+        "10": 127,
+        "01": 136
+      },
+      "valor": 0.486328125,
+      "varianza": 0.0007455907762050629
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 415,
+        "00": 363,
+        "01": 131,
+        "10": 115
+      },
+      "valor": 0.51953125,
+      "varianza": 0.0007129758596420288
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 414,
+        "10": 394,
+        "00": 123,
+        "11": 93
+      },
+      "valor": -0.578125,
+      "varianza": 0.0006501674652099609
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 338,
+        "10": 148,
+        "01": 152,
+        "00": 386
+      },
+      "valor": 0.4140625,
+      "varianza": 0.0008091330528259277
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 382,
+        "00": 375,
+        "01": 125,
+        "10": 142
+      },
+      "valor": 0.478515625,
+      "varianza": 0.0007529519498348236
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 141,
+        "10": 114,
+        "00": 416,
+        "11": 353
+      },
+      "valor": 0.501953125,
+      "varianza": 0.000730510801076889
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 403,
+        "11": 89,
+        "01": 405,
+        "00": 127
+      },
+      "valor": -0.578125,
+      "varianza": 0.0006501674652099609
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 371,
+        "00": 402,
+        "01": 128,
+        "10": 123
+      },
+      "valor": 0.509765625,
+      "varianza": 0.000722791999578476
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 359,
+        "11": 378,
+        "01": 129,
+        "10": 158
+      },
+      "valor": 0.439453125,
+      "varianza": 0.0007879696786403656
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 382,
+        "11": 395,
+        "10": 108,
+        "01": 139
+      },
+      "valor": 0.517578125,
+      "varianza": 0.0007149539887905121
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 390,
+        "00": 117,
+        "10": 413,
+        "11": 104
+      },
+      "valor": -0.568359375,
+      "varianza": 0.0006611011922359467
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 368,
+        "01": 143,
+        "00": 389,
+        "10": 124
+      },
+      "valor": 0.478515625,
+      "varianza": 0.0007529519498348236
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 392,
+        "11": 370,
+        "10": 122,
+        "01": 140
+      },
+      "valor": 0.48828125,
+      "varianza": 0.0007437318563461304
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 403,
+        "01": 139,
+        "11": 355,
+        "10": 127
+      },
+      "valor": 0.48046875,
+      "varianza": 0.0007511228322982788
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 395,
+        "00": 138,
+        "10": 387,
+        "11": 104
+      },
+      "valor": -0.52734375,
+      "varianza": 0.0007049888372421265
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 360,
+        "01": 140,
+        "00": 383,
+        "10": 141
+      },
+      "valor": 0.451171875,
+      "varianza": 0.0007777772843837738
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 380,
+        "11": 383,
+        "10": 135,
+        "01": 126
+      },
+      "valor": 0.490234375,
+      "varianza": 0.000741865485906601
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 379,
+        "11": 362,
+        "01": 153,
+        "10": 130
+      },
+      "valor": 0.447265625,
+      "varianza": 0.0007812045514583588
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 0,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 377,
+        "11": 123,
+        "10": 394,
+        "00": 130
+      },
+      "valor": -0.505859375,
+      "varianza": 0.0007266663014888763
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 8,
+      "conteos": {
+        "11": 370,
+        "00": 448,
+        "01": 106,
+        "10": 100
+      },
+      "valor": 0.59765625,
+      "varianza": 0.0006277412176132202
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 8,
+      "conteos": {
+        "11": 408,
+        "10": 101,
+        "00": 421,
+        "01": 94
+      },
+      "valor": 0.619140625,
+      "varianza": 0.0006022118031978607
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 8,
+      "conteos": {
+        "11": 436,
+        "00": 399,
+        "01": 113,
+        "10": 76
+      },
+      "valor": 0.630859375,
+      "varianza": 0.000587906688451767
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 1,
+      "profundidad_isa": 8,
+      "conteos": {
+        "10": 425,
+        "01": 428,
+        "00": 89,
+        "11": 82
+      },
+      "valor": -0.666015625,
+      "varianza": 0.0005433820188045502
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 107,
+        "11": 379,
+        "00": 442,
+        "10": 96
+      },
+      "valor": 0.603515625,
+      "varianza": 0.000620868057012558
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 398,
+        "10": 99,
+        "11": 410,
+        "01": 117
+      },
+      "valor": 0.578125,
+      "varianza": 0.0006501674652099609
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 430,
+        "11": 401,
+        "10": 89,
+        "01": 104
+      },
+      "valor": 0.623046875,
+      "varianza": 0.0005974732339382172
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 454,
+        "01": 395,
+        "11": 80,
+        "00": 95
+      },
+      "valor": -0.658203125,
+      "varianza": 0.0005534850060939789
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 394,
+        "11": 410,
+        "10": 108,
+        "01": 112
+      },
+      "valor": 0.5703125,
+      "varianza": 0.0006589293479919434
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 114,
+        "00": 390,
+        "01": 122,
+        "11": 398
+      },
+      "valor": 0.5390625,
+      "varianza": 0.0006927847862243652
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 387,
+        "00": 423,
+        "01": 110,
+        "10": 104
+      },
+      "valor": 0.58203125,
+      "varianza": 0.0006457418203353882
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 410,
+        "10": 422,
+        "11": 84,
+        "00": 108
+      },
+      "valor": -0.625,
+      "varianza": 0.0005950927734375
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 117,
+        "00": 379,
+        "11": 416,
+        "10": 112
+      },
+      "valor": 0.552734375,
+      "varianza": 0.0006782077252864838
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 421,
+        "10": 129,
+        "01": 121,
+        "00": 353
+      },
+      "valor": 0.51171875,
+      "varianza": 0.0007208436727523804
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 98,
+        "11": 384,
+        "00": 419,
+        "01": 123
+      },
+      "valor": 0.568359375,
+      "varianza": 0.0006611011922359467
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 393,
+        "01": 427,
+        "00": 118,
+        "11": 86
+      },
+      "valor": -0.6015625,
+      "varianza": 0.000623166561126709
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 99,
+        "11": 366,
+        "00": 447,
+        "01": 112
+      },
+      "valor": 0.587890625,
+      "varianza": 0.0006390474736690521
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 132,
+        "00": 381,
+        "11": 372,
+        "10": 139
+      },
+      "valor": 0.470703125,
+      "varianza": 0.0007601939141750336
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 435,
+        "10": 85,
+        "11": 397,
+        "01": 107
+      },
+      "valor": 0.625,
+      "varianza": 0.0005950927734375
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 397,
+        "00": 108,
+        "01": 431,
+        "11": 88
+      },
+      "valor": -0.6171875,
+      "varianza": 0.0006045699119567871
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 396,
+        "11": 384,
+        "01": 131,
+        "10": 113
+      },
+      "valor": 0.5234375,
+      "varianza": 0.0007089972496032715
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 137,
+        "11": 385,
+        "10": 138,
+        "00": 364
+      },
+      "valor": 0.462890625,
+      "varianza": 0.0007673166692256927
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 398,
+        "11": 406,
+        "01": 110,
+        "10": 110
+      },
+      "valor": 0.5703125,
+      "varianza": 0.0006589293479919434
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 412,
+        "10": 398,
+        "00": 114,
+        "11": 100
+      },
+      "valor": -0.58203125,
+      "varianza": 0.0006457418203353882
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 374,
+        "00": 414,
+        "01": 121,
+        "10": 115
+      },
+      "valor": 0.5390625,
+      "varianza": 0.0006927847862243652
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 380,
+        "00": 384,
+        "10": 129,
+        "01": 131
+      },
+      "valor": 0.4921875,
+      "varianza": 0.0007399916648864746
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 383,
+        "10": 125,
+        "11": 405,
+        "01": 111
+      },
+      "valor": 0.5390625,
+      "varianza": 0.0006927847862243652
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 389,
+        "00": 119,
+        "11": 102,
+        "10": 414
+      },
+      "valor": -0.568359375,
+      "varianza": 0.0006611011922359467
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 382,
+        "00": 391,
+        "10": 131,
+        "01": 120
+      },
+      "valor": 0.509765625,
+      "varianza": 0.000722791999578476
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 128,
+        "11": 374,
+        "01": 128,
+        "00": 394
+      },
+      "valor": 0.5,
+      "varianza": 0.000732421875
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 393,
+        "10": 130,
+        "01": 127,
+        "00": 374
+      },
+      "valor": 0.498046875,
+      "varianza": 0.000734325498342514
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 402,
+        "11": 87,
+        "10": 415,
+        "00": 120
+      },
+      "valor": -0.595703125,
+      "varianza": 0.0006300173699855804
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 405,
+        "10": 127,
+        "01": 132,
+        "11": 360
+      },
+      "valor": 0.494140625,
+      "varianza": 0.0007381103932857513
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 375,
+        "11": 381,
+        "10": 128,
+        "01": 140
+      },
+      "valor": 0.4765625,
+      "varianza": 0.0007547736167907715
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 431,
+        "11": 332,
+        "01": 136,
+        "10": 125
+      },
+      "valor": 0.490234375,
+      "varianza": 0.000741865485906601
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 410,
+        "10": 393,
+        "11": 108,
+        "00": 113
+      },
+      "valor": -0.568359375,
+      "varianza": 0.0006611011922359467
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 122,
+        "00": 407,
+        "11": 358,
+        "01": 137
+      },
+      "valor": 0.494140625,
+      "varianza": 0.0007381103932857513
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 422,
+        "11": 338,
+        "10": 143,
+        "01": 121
+      },
+      "valor": 0.484375,
+      "varianza": 0.0007474422454833984
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 419,
+        "01": 134,
+        "11": 342,
+        "10": 129
+      },
+      "valor": 0.486328125,
+      "varianza": 0.0007455907762050629
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 391,
+        "10": 391,
+        "11": 109,
+        "00": 133
+      },
+      "valor": -0.52734375,
+      "varianza": 0.0007049888372421265
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 140,
+        "00": 430,
+        "01": 121,
+        "11": 333
+      },
+      "valor": 0.490234375,
+      "varianza": 0.000741865485906601
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 141,
+        "11": 364,
+        "00": 370,
+        "10": 149
+      },
+      "valor": 0.43359375,
+      "varianza": 0.000792965292930603
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 126,
+        "11": 380,
+        "00": 390,
+        "10": 128
+      },
+      "valor": 0.50390625,
+      "varianza": 0.0007285922765731812
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 370,
+        "01": 424,
+        "00": 124,
+        "11": 106
+      },
+      "valor": -0.55078125,
+      "varianza": 0.0006803125143051147
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 383,
+        "01": 131,
+        "11": 386,
+        "10": 124
+      },
+      "valor": 0.501953125,
+      "varianza": 0.000730510801076889
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 341,
+        "10": 130,
+        "00": 412,
+        "01": 141
+      },
+      "valor": 0.470703125,
+      "varianza": 0.0007601939141750336
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 124,
+        "11": 361,
+        "00": 379,
+        "01": 160
+      },
+      "valor": 0.4453125,
+      "varianza": 0.0007829070091247559
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 400,
+        "11": 87,
+        "10": 396,
+        "00": 141
+      },
+      "valor": -0.5546875,
+      "varianza": 0.0006760954856872559
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 385,
+        "10": 141,
+        "11": 366,
+        "01": 132
+      },
+      "valor": 0.466796875,
+      "varianza": 0.000763770192861557
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 359,
+        "00": 378,
+        "10": 155,
+        "01": 132
+      },
+      "valor": 0.439453125,
+      "varianza": 0.0007879696786403656
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 368,
+        "01": 133,
+        "00": 406,
+        "10": 117
+      },
+      "valor": 0.51171875,
+      "varianza": 0.0007208436727523804
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 1,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 375,
+        "00": 142,
+        "11": 101,
+        "01": 406
+      },
+      "valor": -0.525390625,
+      "varianza": 0.0007069967687129974
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 8,
+      "conteos": {
+        "01": 92,
+        "11": 412,
+        "00": 419,
+        "10": 101
+      },
+      "valor": 0.623046875,
+      "varianza": 0.0005974732339382172
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 8,
+      "conteos": {
+        "11": 402,
+        "00": 426,
+        "10": 104,
+        "01": 92
+      },
+      "valor": 0.6171875,
+      "varianza": 0.0006045699119567871
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 8,
+      "conteos": {
+        "00": 409,
+        "11": 420,
+        "10": 89,
+        "01": 106
+      },
+      "valor": 0.619140625,
+      "varianza": 0.0006022118031978607
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 2,
+      "profundidad_isa": 8,
+      "conteos": {
+        "10": 442,
+        "11": 76,
+        "00": 96,
+        "01": 410
+      },
+      "valor": -0.6640625,
+      "varianza": 0.0005459189414978027
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 422,
+        "11": 379,
+        "10": 102,
+        "01": 121
+      },
+      "valor": 0.564453125,
+      "varianza": 0.0006654225289821625
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 392,
+        "00": 411,
+        "10": 119,
+        "01": 102
+      },
+      "valor": 0.568359375,
+      "varianza": 0.0006611011922359467
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 447,
+        "11": 391,
+        "10": 98,
+        "01": 88
+      },
+      "valor": 0.63671875,
+      "varianza": 0.0005806535482406616
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 419,
+        "00": 110,
+        "01": 418,
+        "11": 77
+      },
+      "valor": -0.634765625,
+      "varianza": 0.0005830787122249603
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 366,
+        "00": 414,
+        "01": 134,
+        "10": 110
+      },
+      "valor": 0.5234375,
+      "varianza": 0.0007089972496032715
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 409,
+        "11": 389,
+        "10": 108,
+        "01": 118
+      },
+      "valor": 0.55859375,
+      "varianza": 0.0006718486547470093
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 363,
+        "00": 435,
+        "01": 121,
+        "10": 105
+      },
+      "valor": 0.55859375,
+      "varianza": 0.0006718486547470093
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 435,
+        "00": 99,
+        "11": 86,
+        "10": 404
+      },
+      "valor": -0.638671875,
+      "varianza": 0.000578220933675766
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 393,
+        "10": 116,
+        "01": 115,
+        "11": 400
+      },
+      "valor": 0.548828125,
+      "varianza": 0.0006824098527431488
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 127,
+        "11": 389,
+        "00": 398,
+        "01": 110
+      },
+      "valor": 0.537109375,
+      "varianza": 0.0006948374211788177
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 412,
+        "01": 112,
+        "10": 101,
+        "00": 399
+      },
+      "valor": 0.583984375,
+      "varianza": 0.0006435178220272064
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 416,
+        "00": 108,
+        "11": 92,
+        "10": 408
+      },
+      "valor": -0.609375,
+      "varianza": 0.0006139278411865234
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 104,
+        "00": 393,
+        "11": 398,
+        "01": 129
+      },
+      "valor": 0.544921875,
+      "varianza": 0.0006865821778774261
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 389,
+        "10": 150,
+        "01": 113,
+        "00": 372
+      },
+      "valor": 0.486328125,
+      "varianza": 0.0007455907762050629
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 403,
+        "11": 390,
+        "10": 112,
+        "01": 119
+      },
+      "valor": 0.548828125,
+      "varianza": 0.0006824098527431488
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 91,
+        "01": 430,
+        "10": 412,
+        "00": 91
+      },
+      "valor": -0.64453125,
+      "varianza": 0.0005708783864974976
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 132,
+        "11": 372,
+        "00": 404,
+        "10": 116
+      },
+      "valor": 0.515625,
+      "varianza": 0.0007169246673583984
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 385,
+        "10": 125,
+        "11": 377,
+        "01": 137
+      },
+      "valor": 0.48828125,
+      "varianza": 0.0007437318563461304
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 399,
+        "11": 399,
+        "01": 131,
+        "10": 95
+      },
+      "valor": 0.55859375,
+      "varianza": 0.0006718486547470093
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 429,
+        "00": 106,
+        "01": 406,
+        "11": 83
+      },
+      "valor": -0.630859375,
+      "varianza": 0.000587906688451767
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 405,
+        "00": 383,
+        "01": 101,
+        "10": 135
+      },
+      "valor": 0.5390625,
+      "varianza": 0.0006927847862243652
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 134,
+        "11": 377,
+        "00": 391,
+        "01": 122
+      },
+      "valor": 0.5,
+      "varianza": 0.000732421875
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 130,
+        "10": 90,
+        "11": 424,
+        "00": 380
+      },
+      "valor": 0.5703125,
+      "varianza": 0.0006589293479919434
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 110,
+        "11": 89,
+        "01": 408,
+        "10": 417
+      },
+      "valor": -0.611328125,
+      "varianza": 0.0006115995347499847
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 137,
+        "00": 397,
+        "11": 369,
+        "10": 121
+      },
+      "valor": 0.49609375,
+      "varianza": 0.0007362216711044312
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 375,
+        "00": 374,
+        "01": 144,
+        "10": 131
+      },
+      "valor": 0.462890625,
+      "varianza": 0.0007673166692256927
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 134,
+        "00": 380,
+        "10": 126,
+        "11": 384
+      },
+      "valor": 0.4921875,
+      "varianza": 0.0007399916648864746
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 417,
+        "01": 393,
+        "11": 92,
+        "00": 122
+      },
+      "valor": -0.58203125,
+      "varianza": 0.0006457418203353882
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 402,
+        "11": 366,
+        "10": 114,
+        "01": 142
+      },
+      "valor": 0.5,
+      "varianza": 0.000732421875
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 139,
+        "00": 366,
+        "11": 360,
+        "01": 159
+      },
+      "valor": 0.41796875,
+      "varianza": 0.0008059591054916382
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 379,
+        "00": 399,
+        "10": 130,
+        "01": 116
+      },
+      "valor": 0.51953125,
+      "varianza": 0.0007129758596420288
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 115,
+        "01": 419,
+        "00": 100,
+        "10": 390
+      },
+      "valor": -0.580078125,
+      "varianza": 0.000647958368062973
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 388,
+        "10": 127,
+        "11": 375,
+        "01": 134
+      },
+      "valor": 0.490234375,
+      "varianza": 0.000741865485906601
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 374,
+        "00": 374,
+        "01": 136,
+        "10": 140
+      },
+      "valor": 0.4609375,
+      "varianza": 0.0007690787315368652
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 407,
+        "11": 372,
+        "10": 118,
+        "01": 127
+      },
+      "valor": 0.521484375,
+      "varianza": 0.0007109902799129486
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 401,
+        "00": 110,
+        "11": 108,
+        "10": 405
+      },
+      "valor": -0.57421875,
+      "varianza": 0.000654563307762146
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 373,
+        "00": 390,
+        "01": 115,
+        "10": 146
+      },
+      "valor": 0.490234375,
+      "varianza": 0.000741865485906601
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 369,
+        "10": 134,
+        "11": 386,
+        "01": 135
+      },
+      "valor": 0.474609375,
+      "varianza": 0.0007565878331661224
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 387,
+        "11": 372,
+        "10": 133,
+        "01": 132
+      },
+      "valor": 0.482421875,
+      "varianza": 0.0007492862641811371
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 403,
+        "10": 396,
+        "11": 110,
+        "00": 115
+      },
+      "valor": -0.560546875,
+      "varianza": 0.0006697140634059906
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 388,
+        "01": 119,
+        "11": 368,
+        "10": 149
+      },
+      "valor": 0.4765625,
+      "varianza": 0.0007547736167907715
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 390,
+        "10": 135,
+        "01": 148,
+        "11": 351
+      },
+      "valor": 0.447265625,
+      "varianza": 0.0007812045514583588
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 378,
+        "11": 365,
+        "01": 140,
+        "10": 141
+      },
+      "valor": 0.451171875,
+      "varianza": 0.0007777772843837738
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 392,
+        "01": 373,
+        "00": 137,
+        "11": 122
+      },
+      "valor": -0.494140625,
+      "varianza": 0.0007381103932857513
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 147,
+        "11": 348,
+        "00": 377,
+        "01": 152
+      },
+      "valor": 0.416015625,
+      "varianza": 0.0008075498044490814
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 375,
+        "11": 350,
+        "01": 140,
+        "10": 159
+      },
+      "valor": 0.416015625,
+      "varianza": 0.0008075498044490814
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 385,
+        "10": 137,
+        "11": 368,
+        "01": 134
+      },
+      "valor": 0.470703125,
+      "varianza": 0.0007601939141750336
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 2,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 413,
+        "00": 117,
+        "11": 107,
+        "10": 387
+      },
+      "valor": -0.5625,
+      "varianza": 0.000667572021484375
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 8,
+      "conteos": {
+        "11": 402,
+        "10": 103,
+        "00": 439,
+        "01": 80
+      },
+      "valor": 0.642578125,
+      "varianza": 0.000573333352804184
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 8,
+      "conteos": {
+        "00": 458,
+        "11": 374,
+        "10": 95,
+        "01": 97
+      },
+      "valor": 0.625,
+      "varianza": 0.0005950927734375
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 8,
+      "conteos": {
+        "11": 431,
+        "00": 413,
+        "10": 94,
+        "01": 86
+      },
+      "valor": 0.6484375,
+      "varianza": 0.000565946102142334
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 3,
+      "profundidad_isa": 8,
+      "conteos": {
+        "10": 432,
+        "01": 427,
+        "00": 88,
+        "11": 77
+      },
+      "valor": -0.677734375,
+      "varianza": 0.0005280040204524994
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 381,
+        "00": 394,
+        "01": 145,
+        "10": 104
+      },
+      "valor": 0.513671875,
+      "varianza": 0.0007188878953456879
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 389,
+        "00": 430,
+        "10": 108,
+        "01": 97
+      },
+      "valor": 0.599609375,
+      "varianza": 0.0006254576146602631
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 410,
+        "11": 417,
+        "01": 115,
+        "10": 82
+      },
+      "valor": 0.615234375,
+      "varianza": 0.0006069205701351166
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 81,
+        "10": 438,
+        "01": 416,
+        "11": 89
+      },
+      "valor": -0.66796875,
+      "varianza": 0.0005408376455307007
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 121,
+        "00": 414,
+        "11": 373,
+        "10": 116
+      },
+      "valor": 0.537109375,
+      "varianza": 0.0006948374211788177
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 128,
+        "00": 411,
+        "11": 366,
+        "10": 119
+      },
+      "valor": 0.517578125,
+      "varianza": 0.0007149539887905121
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 414,
+        "11": 379,
+        "10": 109,
+        "01": 122
+      },
+      "valor": 0.548828125,
+      "varianza": 0.0006824098527431488
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 113,
+        "10": 418,
+        "01": 411,
+        "00": 82
+      },
+      "valor": -0.619140625,
+      "varianza": 0.0006022118031978607
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 425,
+        "11": 360,
+        "10": 108,
+        "01": 131
+      },
+      "valor": 0.533203125,
+      "varianza": 0.000698920339345932
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 408,
+        "11": 384,
+        "01": 121,
+        "10": 111
+      },
+      "valor": 0.546875,
+      "varianza": 0.0006844997406005859
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 382,
+        "00": 429,
+        "01": 113,
+        "10": 100
+      },
+      "valor": 0.583984375,
+      "varianza": 0.0006435178220272064
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 414,
+        "01": 404,
+        "00": 108,
+        "11": 98
+      },
+      "valor": -0.59765625,
+      "varianza": 0.0006277412176132202
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 410,
+        "11": 394,
+        "01": 107,
+        "10": 113
+      },
+      "valor": 0.5703125,
+      "varianza": 0.0006589293479919434
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 136,
+        "00": 386,
+        "10": 135,
+        "11": 367
+      },
+      "valor": 0.470703125,
+      "varianza": 0.0007601939141750336
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 369,
+        "00": 440,
+        "10": 103,
+        "01": 112
+      },
+      "valor": 0.580078125,
+      "varianza": 0.000647958368062973
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 120,
+        "01": 361,
+        "10": 438,
+        "11": 105
+      },
+      "valor": -0.560546875,
+      "varianza": 0.0006697140634059906
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 113,
+        "11": 400,
+        "10": 130,
+        "00": 381
+      },
+      "valor": 0.525390625,
+      "varianza": 0.0007069967687129974
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 136,
+        "00": 372,
+        "01": 134,
+        "11": 382
+      },
+      "valor": 0.47265625,
+      "varianza": 0.0007583945989608765
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 438,
+        "10": 91,
+        "11": 377,
+        "01": 118
+      },
+      "valor": 0.591796875,
+      "varianza": 0.0006345473229885101
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 418,
+        "11": 78,
+        "10": 411,
+        "00": 117
+      },
+      "valor": -0.619140625,
+      "varianza": 0.0006022118031978607
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 132,
+        "00": 403,
+        "11": 375,
+        "10": 114
+      },
+      "valor": 0.51953125,
+      "varianza": 0.0007129758596420288
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 145,
+        "11": 390,
+        "00": 382,
+        "01": 107
+      },
+      "valor": 0.5078125,
+      "varianza": 0.0007247328758239746
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 391,
+        "11": 406,
+        "10": 114,
+        "01": 113
+      },
+      "valor": 0.556640625,
+      "varianza": 0.000673975795507431
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 418,
+        "01": 393,
+        "11": 89,
+        "00": 124
+      },
+      "valor": -0.583984375,
+      "varianza": 0.0006435178220272064
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 389,
+        "10": 114,
+        "11": 377,
+        "01": 144
+      },
+      "valor": 0.49609375,
+      "varianza": 0.0007362216711044312
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 379,
+        "10": 139,
+        "01": 130,
+        "00": 376
+      },
+      "valor": 0.474609375,
+      "varianza": 0.0007565878331661224
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 362,
+        "00": 411,
+        "01": 140,
+        "10": 111
+      },
+      "valor": 0.509765625,
+      "varianza": 0.000722791999578476
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 405,
+        "10": 408,
+        "00": 107,
+        "11": 104
+      },
+      "valor": -0.587890625,
+      "varianza": 0.0006390474736690521
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 397,
+        "01": 104,
+        "11": 398,
+        "10": 125
+      },
+      "valor": 0.552734375,
+      "varianza": 0.0006782077252864838
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 381,
+        "11": 379,
+        "10": 133,
+        "01": 131
+      },
+      "valor": 0.484375,
+      "varianza": 0.0007474422454833984
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 134,
+        "11": 385,
+        "01": 121,
+        "00": 384
+      },
+      "valor": 0.501953125,
+      "varianza": 0.000730510801076889
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 415,
+        "01": 382,
+        "11": 112,
+        "00": 115
+      },
+      "valor": -0.556640625,
+      "varianza": 0.000673975795507431
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 137,
+        "11": 382,
+        "00": 392,
+        "10": 113
+      },
+      "valor": 0.51171875,
+      "varianza": 0.0007208436727523804
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 135,
+        "01": 144,
+        "11": 351,
+        "00": 394
+      },
+      "valor": 0.455078125,
+      "varianza": 0.0007743202149868011
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 137,
+        "00": 407,
+        "11": 365,
+        "10": 115
+      },
+      "valor": 0.5078125,
+      "varianza": 0.0007247328758239746
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 388,
+        "10": 392,
+        "00": 141,
+        "11": 103
+      },
+      "valor": -0.5234375,
+      "varianza": 0.0007089972496032715
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 409,
+        "11": 356,
+        "01": 126,
+        "10": 133
+      },
+      "valor": 0.494140625,
+      "varianza": 0.0007381103932857513
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 369,
+        "00": 368,
+        "01": 145,
+        "10": 142
+      },
+      "valor": 0.439453125,
+      "varianza": 0.0007879696786403656
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 409,
+        "11": 369,
+        "01": 138,
+        "10": 108
+      },
+      "valor": 0.51953125,
+      "varianza": 0.0007129758596420288
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 403,
+        "10": 400,
+        "00": 111,
+        "11": 110
+      },
+      "valor": -0.568359375,
+      "varianza": 0.0006611011922359467
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 390,
+        "11": 347,
+        "01": 151,
+        "10": 136
+      },
+      "valor": 0.439453125,
+      "varianza": 0.0007879696786403656
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 351,
+        "00": 377,
+        "10": 152,
+        "01": 144
+      },
+      "valor": 0.421875,
+      "varianza": 0.0008027553558349609
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 361,
+        "00": 393,
+        "01": 146,
+        "10": 124
+      },
+      "valor": 0.47265625,
+      "varianza": 0.0007583945989608765
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 105,
+        "01": 417,
+        "10": 409,
+        "11": 93
+      },
+      "valor": -0.61328125,
+      "varianza": 0.0006092637777328491
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 409,
+        "01": 137,
+        "10": 135,
+        "11": 343
+      },
+      "valor": 0.46875,
+      "varianza": 0.0007619857788085938
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 398,
+        "11": 337,
+        "10": 146,
+        "01": 143
+      },
+      "valor": 0.435546875,
+      "varianza": 0.0007913075387477875
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 387,
+        "10": 120,
+        "01": 128,
+        "11": 389
+      },
+      "valor": 0.515625,
+      "varianza": 0.0007169246673583984
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 3,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 387,
+        "01": 408,
+        "00": 118,
+        "11": 111
+      },
+      "valor": -0.552734375,
+      "varianza": 0.0006782077252864838
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 8,
+      "conteos": {
+        "00": 430,
+        "10": 94,
+        "11": 393,
+        "01": 107
+      },
+      "valor": 0.607421875,
+      "varianza": 0.0006162486970424652
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 8,
+      "conteos": {
+        "00": 453,
+        "11": 376,
+        "01": 101,
+        "10": 94
+      },
+      "valor": 0.619140625,
+      "varianza": 0.0006022118031978607
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 8,
+      "conteos": {
+        "00": 431,
+        "10": 81,
+        "11": 417,
+        "01": 95
+      },
+      "valor": 0.65625,
+      "varianza": 0.0005559921264648438
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 4,
+      "profundidad_isa": 8,
+      "conteos": {
+        "01": 441,
+        "10": 413,
+        "00": 99,
+        "11": 71
+      },
+      "valor": -0.66796875,
+      "varianza": 0.0005408376455307007
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 118,
+        "00": 421,
+        "10": 101,
+        "11": 384
+      },
+      "valor": 0.572265625,
+      "varianza": 0.0006567500531673431
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 383,
+        "11": 414,
+        "01": 113,
+        "10": 114
+      },
+      "valor": 0.556640625,
+      "varianza": 0.000673975795507431
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 112,
+        "00": 426,
+        "10": 96,
+        "11": 390
+      },
+      "valor": 0.59375,
+      "varianza": 0.0006322860717773438
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 439,
+        "10": 423,
+        "11": 78,
+        "00": 84
+      },
+      "valor": -0.68359375,
+      "varianza": 0.0005202144384384155
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 407,
+        "10": 118,
+        "11": 368,
+        "01": 131
+      },
+      "valor": 0.513671875,
+      "varianza": 0.0007188878953456879
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 388,
+        "00": 410,
+        "01": 118,
+        "10": 108
+      },
+      "valor": 0.55859375,
+      "varianza": 0.0006718486547470093
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 409,
+        "11": 394,
+        "10": 101,
+        "01": 120
+      },
+      "valor": 0.568359375,
+      "varianza": 0.0006611011922359467
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 400,
+        "00": 112,
+        "01": 408,
+        "11": 104
+      },
+      "valor": -0.578125,
+      "varianza": 0.0006501674652099609
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 116,
+        "01": 125,
+        "00": 401,
+        "11": 382
+      },
+      "valor": 0.529296875,
+      "varianza": 0.0007029734551906586
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 380,
+        "11": 386,
+        "01": 122,
+        "10": 136
+      },
+      "valor": 0.49609375,
+      "varianza": 0.0007362216711044312
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 368,
+        "00": 415,
+        "01": 118,
+        "10": 123
+      },
+      "valor": 0.529296875,
+      "varianza": 0.0007029734551906586
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 424,
+        "10": 393,
+        "11": 97,
+        "00": 110
+      },
+      "valor": -0.595703125,
+      "varianza": 0.0006300173699855804
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 408,
+        "11": 378,
+        "10": 120,
+        "01": 118
+      },
+      "valor": 0.53515625,
+      "varianza": 0.0006968826055526733
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 402,
+        "11": 369,
+        "01": 129,
+        "10": 124
+      },
+      "valor": 0.505859375,
+      "varianza": 0.0007266663014888763
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 422,
+        "11": 405,
+        "10": 90,
+        "01": 107
+      },
+      "valor": 0.615234375,
+      "varianza": 0.0006069205701351166
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 398,
+        "10": 424,
+        "11": 85,
+        "00": 117
+      },
+      "valor": -0.60546875,
+      "varianza": 0.0006185621023178101
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 406,
+        "11": 365,
+        "10": 130,
+        "01": 123
+      },
+      "valor": 0.505859375,
+      "varianza": 0.0007266663014888763
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 121,
+        "01": 122,
+        "11": 365,
+        "00": 416
+      },
+      "valor": 0.525390625,
+      "varianza": 0.0007069967687129974
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 396,
+        "00": 403,
+        "01": 119,
+        "10": 106
+      },
+      "valor": 0.560546875,
+      "varianza": 0.0006697140634059906
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 136,
+        "11": 80,
+        "01": 413,
+        "10": 395
+      },
+      "valor": -0.578125,
+      "varianza": 0.0006501674652099609
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 410,
+        "01": 123,
+        "11": 379,
+        "10": 112
+      },
+      "valor": 0.541015625,
+      "varianza": 0.0006907247006893158
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 117,
+        "11": 348,
+        "00": 408,
+        "01": 151
+      },
+      "valor": 0.4765625,
+      "varianza": 0.0007547736167907715
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 409,
+        "10": 96,
+        "11": 396,
+        "01": 123
+      },
+      "valor": 0.572265625,
+      "varianza": 0.0006567500531673431
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 120,
+        "10": 420,
+        "01": 398,
+        "11": 86
+      },
+      "valor": -0.59765625,
+      "varianza": 0.0006277412176132202
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 400,
+        "01": 117,
+        "00": 400,
+        "10": 107
+      },
+      "valor": 0.5625,
+      "varianza": 0.000667572021484375
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 131,
+        "00": 387,
+        "10": 134,
+        "11": 372
+      },
+      "valor": 0.482421875,
+      "varianza": 0.0007492862641811371
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 398,
+        "11": 387,
+        "01": 119,
+        "10": 120
+      },
+      "valor": 0.533203125,
+      "varianza": 0.000698920339345932
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 408,
+        "00": 122,
+        "10": 391,
+        "11": 103
+      },
+      "valor": -0.560546875,
+      "varianza": 0.0006697140634059906
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 364,
+        "01": 139,
+        "00": 393,
+        "10": 128
+      },
+      "valor": 0.478515625,
+      "varianza": 0.0007529519498348236
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 383,
+        "01": 118,
+        "11": 393,
+        "10": 130
+      },
+      "valor": 0.515625,
+      "varianza": 0.0007169246673583984
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 408,
+        "10": 131,
+        "11": 367,
+        "01": 118
+      },
+      "valor": 0.513671875,
+      "varianza": 0.0007188878953456879
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 417,
+        "00": 115,
+        "01": 393,
+        "11": 99
+      },
+      "valor": -0.58203125,
+      "varianza": 0.0006457418203353882
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 377,
+        "11": 392,
+        "01": 132,
+        "10": 123
+      },
+      "valor": 0.501953125,
+      "varianza": 0.000730510801076889
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 331,
+        "10": 141,
+        "00": 418,
+        "01": 134
+      },
+      "valor": 0.462890625,
+      "varianza": 0.0007673166692256927
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 376,
+        "00": 396,
+        "10": 118,
+        "01": 134
+      },
+      "valor": 0.5078125,
+      "varianza": 0.0007247328758239746
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 132,
+        "01": 421,
+        "10": 365,
+        "11": 106
+      },
+      "valor": -0.53515625,
+      "varianza": 0.0006968826055526733
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 133,
+        "01": 138,
+        "00": 395,
+        "11": 358
+      },
+      "valor": 0.470703125,
+      "varianza": 0.0007601939141750336
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 128,
+        "00": 374,
+        "10": 143,
+        "11": 379
+      },
+      "valor": 0.470703125,
+      "varianza": 0.0007601939141750336
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 132,
+        "11": 347,
+        "10": 131,
+        "00": 414
+      },
+      "valor": 0.486328125,
+      "varianza": 0.0007455907762050629
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 408,
+        "10": 384,
+        "00": 123,
+        "11": 109
+      },
+      "valor": -0.546875,
+      "varianza": 0.0006844997406005859
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 354,
+        "00": 395,
+        "10": 135,
+        "01": 140
+      },
+      "valor": 0.462890625,
+      "varianza": 0.0007673166692256927
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 361,
+        "01": 149,
+        "11": 378,
+        "10": 136
+      },
+      "valor": 0.443359375,
+      "varianza": 0.000784602016210556
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 140,
+        "10": 114,
+        "00": 393,
+        "11": 377
+      },
+      "valor": 0.50390625,
+      "varianza": 0.0007285922765731812
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 102,
+        "10": 402,
+        "01": 391,
+        "00": 129
+      },
+      "valor": -0.548828125,
+      "varianza": 0.0006824098527431488
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 151,
+        "11": 350,
+        "00": 379,
+        "10": 144
+      },
+      "valor": 0.423828125,
+      "varianza": 0.0008011423051357269
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 366,
+        "11": 369,
+        "10": 144,
+        "01": 145
+      },
+      "valor": 0.435546875,
+      "varianza": 0.0007913075387477875
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 138,
+        "00": 402,
+        "11": 355,
+        "01": 129
+      },
+      "valor": 0.478515625,
+      "varianza": 0.0007529519498348236
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 4,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 398,
+        "11": 126,
+        "10": 386,
+        "00": 114
+      },
+      "valor": -0.53125,
+      "varianza": 0.0007009506225585938
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 8,
+      "conteos": {
+        "11": 384,
+        "00": 450,
+        "01": 93,
+        "10": 97
+      },
+      "valor": 0.62890625,
+      "varianza": 0.0005903095006942749
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 8,
+      "conteos": {
+        "11": 394,
+        "00": 425,
+        "01": 106,
+        "10": 99
+      },
+      "valor": 0.599609375,
+      "varianza": 0.0006254576146602631
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 8,
+      "conteos": {
+        "11": 409,
+        "00": 452,
+        "01": 98,
+        "10": 65
+      },
+      "valor": 0.681640625,
+      "varianza": 0.0005228184163570404
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 0,
+      "espera_aplicada_us": 0.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 5,
+      "profundidad_isa": 8,
+      "conteos": {
+        "01": 454,
+        "10": 404,
+        "00": 95,
+        "11": 71
+      },
+      "valor": -0.67578125,
+      "varianza": 0.0005305856466293335
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 421,
+        "10": 103,
+        "11": 390,
+        "01": 110
+      },
+      "valor": 0.583984375,
+      "varianza": 0.0006435178220272064
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 379,
+        "00": 408,
+        "10": 121,
+        "01": 116
+      },
+      "valor": 0.537109375,
+      "varianza": 0.0006948374211788177
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 97,
+        "00": 438,
+        "11": 402,
+        "10": 87
+      },
+      "valor": 0.640625,
+      "varianza": 0.0005757808685302734
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 1,
+      "espera_aplicada_us": 1.0000000000000002,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 454,
+        "01": 414,
+        "11": 69,
+        "00": 87
+      },
+      "valor": -0.6953125,
+      "varianza": 0.0005044341087341309
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 114,
+        "00": 427,
+        "11": 380,
+        "10": 103
+      },
+      "valor": 0.576171875,
+      "varianza": 0.0006523691117763519
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 389,
+        "10": 86,
+        "01": 125,
+        "00": 424
+      },
+      "valor": 0.587890625,
+      "varianza": 0.0006390474736690521
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 393,
+        "00": 418,
+        "10": 106,
+        "01": 107
+      },
+      "valor": 0.583984375,
+      "varianza": 0.0006435178220272064
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 2,
+      "espera_aplicada_us": 2.0000000000000004,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 430,
+        "10": 390,
+        "11": 94,
+        "00": 110
+      },
+      "valor": -0.6015625,
+      "varianza": 0.000623166561126709
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 127,
+        "10": 90,
+        "00": 447,
+        "11": 360
+      },
+      "valor": 0.576171875,
+      "varianza": 0.0006523691117763519
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 388,
+        "11": 383,
+        "10": 119,
+        "01": 134
+      },
+      "valor": 0.505859375,
+      "varianza": 0.0007266663014888763
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 411,
+        "11": 392,
+        "10": 99,
+        "01": 122
+      },
+      "valor": 0.568359375,
+      "varianza": 0.0006611011922359467
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 3,
+      "espera_aplicada_us": 3.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 404,
+        "11": 94,
+        "00": 99,
+        "10": 427
+      },
+      "valor": -0.623046875,
+      "varianza": 0.0005974732339382172
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 401,
+        "11": 392,
+        "01": 109,
+        "10": 122
+      },
+      "valor": 0.548828125,
+      "varianza": 0.0006824098527431488
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 358,
+        "00": 405,
+        "10": 130,
+        "01": 131
+      },
+      "valor": 0.490234375,
+      "varianza": 0.000741865485906601
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 398,
+        "01": 134,
+        "00": 373,
+        "10": 119
+      },
+      "valor": 0.505859375,
+      "varianza": 0.0007266663014888763
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 4,
+      "espera_aplicada_us": 4.000000000000001,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 425,
+        "01": 417,
+        "11": 76,
+        "00": 106
+      },
+      "valor": -0.64453125,
+      "varianza": 0.0005708783864974976
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 126,
+        "11": 362,
+        "00": 409,
+        "10": 127
+      },
+      "valor": 0.505859375,
+      "varianza": 0.0007266663014888763
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 378,
+        "10": 134,
+        "00": 384,
+        "01": 128
+      },
+      "valor": 0.48828125,
+      "varianza": 0.0007437318563461304
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 380,
+        "00": 411,
+        "10": 114,
+        "01": 119
+      },
+      "valor": 0.544921875,
+      "varianza": 0.0006865821778774261
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 5,
+      "espera_aplicada_us": 5.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 408,
+        "11": 96,
+        "01": 407,
+        "00": 113
+      },
+      "valor": -0.591796875,
+      "varianza": 0.0006345473229885101
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 100,
+        "00": 420,
+        "11": 394,
+        "01": 110
+      },
+      "valor": 0.58984375,
+      "varianza": 0.0006368011236190796
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 369,
+        "00": 397,
+        "10": 135,
+        "01": 123
+      },
+      "valor": 0.49609375,
+      "varianza": 0.0007362216711044312
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 379,
+        "00": 412,
+        "01": 121,
+        "10": 112
+      },
+      "valor": 0.544921875,
+      "varianza": 0.0006865821778774261
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 6,
+      "espera_aplicada_us": 6.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 394,
+        "10": 415,
+        "11": 119,
+        "00": 96
+      },
+      "valor": -0.580078125,
+      "varianza": 0.000647958368062973
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 396,
+        "01": 122,
+        "11": 393,
+        "10": 113
+      },
+      "valor": 0.541015625,
+      "varianza": 0.0006907247006893158
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 338,
+        "00": 408,
+        "10": 132,
+        "01": 146
+      },
+      "valor": 0.45703125,
+      "varianza": 0.0007725805044174194
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 349,
+        "00": 447,
+        "10": 106,
+        "01": 122
+      },
+      "valor": 0.5546875,
+      "varianza": 0.0006760954856872559
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 7,
+      "espera_aplicada_us": 7.000000000000001,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 404,
+        "11": 94,
+        "01": 414,
+        "00": 112
+      },
+      "valor": -0.59765625,
+      "varianza": 0.0006277412176132202
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 133,
+        "11": 367,
+        "00": 388,
+        "01": 136
+      },
+      "valor": 0.474609375,
+      "varianza": 0.0007565878331661224
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 135,
+        "11": 374,
+        "01": 146,
+        "00": 369
+      },
+      "valor": 0.451171875,
+      "varianza": 0.0007777772843837738
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 404,
+        "11": 370,
+        "01": 128,
+        "10": 122
+      },
+      "valor": 0.51171875,
+      "varianza": 0.0007208436727523804
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 8,
+      "espera_aplicada_us": 8.000000000000002,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 393,
+        "01": 411,
+        "11": 109,
+        "00": 111
+      },
+      "valor": -0.5703125,
+      "varianza": 0.0006589293479919434
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 369,
+        "00": 408,
+        "01": 136,
+        "10": 111
+      },
+      "valor": 0.517578125,
+      "varianza": 0.0007149539887905121
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 388,
+        "01": 136,
+        "10": 149,
+        "11": 351
+      },
+      "valor": 0.443359375,
+      "varianza": 0.000784602016210556
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 392,
+        "01": 152,
+        "10": 115,
+        "00": 365
+      },
+      "valor": 0.478515625,
+      "varianza": 0.0007529519498348236
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 9,
+      "espera_aplicada_us": 9.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 426,
+        "10": 374,
+        "11": 106,
+        "00": 118
+      },
+      "valor": -0.5625,
+      "varianza": 0.000667572021484375
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 379,
+        "00": 398,
+        "01": 128,
+        "10": 119
+      },
+      "valor": 0.517578125,
+      "varianza": 0.0007149539887905121
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 130,
+        "11": 387,
+        "10": 128,
+        "00": 379
+      },
+      "valor": 0.49609375,
+      "varianza": 0.0007362216711044312
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 147,
+        "10": 111,
+        "11": 355,
+        "00": 411
+      },
+      "valor": 0.49609375,
+      "varianza": 0.0007362216711044312
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 10,
+      "espera_aplicada_us": 10.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "01": 394,
+        "10": 395,
+        "11": 95,
+        "00": 140
+      },
+      "valor": -0.541015625,
+      "varianza": 0.0006907247006893158
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 355,
+        "10": 146,
+        "01": 141,
+        "11": 382
+      },
+      "valor": 0.439453125,
+      "varianza": 0.0007879696786403656
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 357,
+        "00": 392,
+        "01": 140,
+        "10": 135
+      },
+      "valor": 0.462890625,
+      "varianza": 0.0007673166692256927
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 412,
+        "11": 367,
+        "01": 135,
+        "10": 110
+      },
+      "valor": 0.521484375,
+      "varianza": 0.0007109902799129486
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 11,
+      "espera_aplicada_us": 11.000000000000002,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 109,
+        "10": 383,
+        "01": 417,
+        "11": 115
+      },
+      "valor": -0.5625,
+      "varianza": 0.000667572021484375
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 0,
+      "angulo_a": 0,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 367,
+        "01": 152,
+        "11": 379,
+        "10": 126
+      },
+      "valor": 0.45703125,
+      "varianza": 0.0007725805044174194
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 1,
+      "angulo_a": 0,
+      "angulo_b": -0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "11": 363,
+        "00": 372,
+        "01": 164,
+        "10": 125
+      },
+      "valor": 0.435546875,
+      "varianza": 0.0007913075387477875
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 2,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": 0.7853981633974483,
+      "peso": 1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "10": 118,
+        "11": 375,
+        "01": 141,
+        "00": 390
+      },
+      "valor": 0.494140625,
+      "varianza": 0.0007381103932857513
+    },
+    {
+      "qubits": [
+        22,
+        23
+      ],
+      "espera_us": 12,
+      "espera_aplicada_us": 12.0,
+      "contexto": 3,
+      "angulo_a": 1.5707963267948966,
+      "angulo_b": -0.7853981633974483,
+      "peso": -1,
+      "sublote": 5,
+      "profundidad_isa": 13,
+      "conteos": {
+        "00": 128,
+        "10": 373,
+        "11": 110,
+        "01": 413
+      },
+      "valor": -0.53515625,
+      "varianza": 0.0006968826055526733
+    }
+  ]
+}

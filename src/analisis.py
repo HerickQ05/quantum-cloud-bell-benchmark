@@ -98,7 +98,7 @@ def leer_corridas(experimento, modo=None):
     return pd.concat(tablas, ignore_index=True) if tablas else pd.DataFrame()
 
 
-def deriva(modo, backend, condicion, pares, disparos, sublotes):
+def deriva(modo, backend, condicion, pares, disparos, sublotes, sesiones=None):
     """Compara por par con su primera sesión y conserva el último intento."""
     tabla = leer_corridas("E5", modo)
     if tabla.empty:
@@ -110,6 +110,8 @@ def deriva(modo, backend, condicion, pares, disparos, sublotes):
         & (tabla.n_bins == sublotes)
         & tabla.qubits.isin([str(tuple(p)) for p in pares])
     ]
+    if sesiones is not None:
+        tabla = tabla[tabla.sesion.isin(sesiones)]
     series = []
     for _, grupo in tabla.groupby("qubits"):
         grupo = (
