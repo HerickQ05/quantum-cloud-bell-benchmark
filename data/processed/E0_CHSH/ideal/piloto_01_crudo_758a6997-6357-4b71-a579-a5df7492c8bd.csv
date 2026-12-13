@@ -1,0 +1,2 @@
+qubits,n,espera_us,angulo,valor,error_estandar,n_bins,media_bins,de_bins,inf95_bins,sup95_bins,T1_0_us,T2_0_us,lectura_0,T1_1_us,T2_1_us,lectura_1,error_lectura,puerta,error_2q,ideal,limite,ventaja,violacion_95,diferencia_ideal,inf95,sup95
+"(0, 1)",2,0,,2.8470052083333335,0.017922481108119098,6,2.8470052083333335,0.040962887722582705,2.8040172940441974,2.8899931226224695,,,,,,,,,,2.8284271247461903,2,1.4235026041666667,True,0.01857808358714319,2.81187714536142,2.8821332713052468
